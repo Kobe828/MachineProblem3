@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "102246722294",
+    "project_id": "insertdb-f43a3",
+    "storage_bucket": "insertdb-f43a3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:102246722294:android:f8ce3fff1ac0b59a515ad7",
+        "android_client_info": {
+          "package_name": "com.example.insert_db"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDHD48bZrtvVKKOvlYOQZgckpG2mmezzO8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
